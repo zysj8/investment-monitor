@@ -1,7 +1,7 @@
-【系统更新时间】2026-12-15
-✅ CNN恐惧贪婪（官方）：23
-✅ VIX：24.7
-✅ 标普RSI14：35.6
-✅ 纳指RSI14：49.0
+【系统更新时间】2026-12-16
+✅ CNN恐惧贪婪（官方）：22
+✅ VIX：24.2
+✅ 标普RSI14：nan
+✅ 纳指RSI14：nan
 ❌ PE失败 | <a href='https://www.multpl.com/s-p-500-pe-ratio' target='_blank'>PE查询</a>
 ❌ PB失败 | <a href='https://www.multpl.com/s-p-500-price-to-book' target='_blank'>PB查询</a>
